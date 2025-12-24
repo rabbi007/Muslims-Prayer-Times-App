@@ -1,68 +1,60 @@
-:root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
+/* global.css */
 
-  color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
-
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-a {
-  font-weight: 500;
-  color: #646cff;
-  text-decoration: inherit;
-}
-a:hover {
-  color: #535bf2;
-}
-
-body {
+/* Reset some default styles */
+* {
   margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Apply font-family globally */
+body {
+  font-family: 'verdana', sans-serif;
+  background-color: #ecf0f1; /* Light background */
   display: flex;
-  place-items: center;
-  min-width: 320px;
-  min-height: 100vh;
+  justify-content: center; /* Horizontally center content */
+  align-items: center; /* Vertically center content */
+  height: 100vh; /* Full viewport height */
+  padding: 20px;
+  text-align: center;
 }
 
-h1 {
-  font-size: 3.2em;
-  line-height: 1.1;
+/* Ensure that the main container (App) also has centered content */
+.App {
+  width: 100%;
+  max-width: 800px; /* Limiting width for larger screens */
+  padding: 20px;
+  background-color: #ffffff; /* White background for the content */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
 }
 
-button {
-  border-radius: 8px;
-  border: 1px solid transparent;
-  padding: 0.6em 1.2em;
-  font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
-  background-color: #1a1a1a;
-  cursor: pointer;
-  transition: border-color 0.25s;
-}
-button:hover {
-  border-color: #646cff;
-}
-button:focus,
-button:focus-visible {
-  outline: 4px auto -webkit-focus-ring-color;
+/* Optional: Styling for headers */
+h1, h2 {
+  font-size: 28px;
+  color: #2c3e50; /* Darker text color for headers */
+  margin-bottom: 20px;
 }
 
-@media (prefers-color-scheme: light) {
-  :root {
-    color: #213547;
-    background-color: #ffffff;
+/* Make sure all paragraphs are spaced out */
+p {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #34495e; /* Darker text color */
+}
+
+/* Adjusting for mobile responsiveness */
+@media (max-width: 600px) {
+  .App {
+    width: 100%; /* Take up 100% of the width on small screens */
+    padding: 15px;
   }
-  a:hover {
-    color: #747bff;
+  
+  h1, h2 {
+    font-size: 24px; /* Slightly smaller font size for small screens */
   }
-  button {
-    background-color: #f9f9f9;
+
+  p {
+    font-size: 16px;
   }
 }
